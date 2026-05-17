@@ -1,0 +1,15 @@
+[TRAINS]
+id=1|name=q|coach_count=4
+[END_TRAINS]
+
+[COACHES]
+train=1|coaches=2,4
+[END_COACHES]
+
+[NETWORK]
+0,4,20
+1,4,5
+[END_NETWORK]
+
+[SEATS]
+[END_SEATS]
